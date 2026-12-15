@@ -129,7 +129,8 @@ finally:
 <img width="926" height="677" alt="image" src="https://github.com/user-attachments/assets/c44db500-9815-4140-9ef3-69b2de11a981" />
 
 ## Code Execution Output
-<img width="1800" height="1190" alt="image" src="https://github.com/user-attachments/assets/cf74ce39-0848-485c-9f98-947061aab8e6" />
+<img width="1472" height="1600" alt="image" src="https://github.com/user-attachments/assets/8869f472-baef-4425-9c53-8834482d1ce7" />
+<img width="1600" height="1505" alt="image" src="https://github.com/user-attachments/assets/58e7bbbf-4f79-4dcc-a063-12e6e3264e17" />
 
 # Result
 The automatic street light control system was successfully designed and simulated using Raspberry Pi 4 and an LDR sensor. The system detected the surrounding light intensity and automatically switched the LED ON under dark conditions and OFF under bright conditions using threshold-based control.
